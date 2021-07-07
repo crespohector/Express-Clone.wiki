@@ -20,13 +20,9 @@
     
 * Users can purchase items filling out an order and shipping form.
 
-## 6. Reviews
-    
+## 6. Bonus Features
+        
 * Users can create reviews for a product.
 * Users can edit reviews.
 * Users can delete their reviews.
 * Users can view all reviews in their profile.
-
-## 8. Bonus Features
-        
-* Enter statement here
