@@ -8,25 +8,22 @@
 
 ## 2. Hosting on Heroku
 
-## 3. Ask Questions
+## 3. [Enter MVP Here]
     
-* Logged in users can create questions.
-* Logged in users can edit and delete their own questions.
+* Enter statement here
 
-## 4. Answer Questions
-
-* Logged in users can answer a question.
-* Logged in users can edit and delete their own answers.
-
-## 5. Search Questions
+## 4. [Enter MVP Here]
     
-* Guest and logged in users can search for specific questions.
+* Enter statement here
 
-## 6. Upvote/Downvote Answer
-* Logged in users can upvote/downvote an answer.
+## 5. [Enter MVP Here]
+    
+* Enter statement here
+
+## 6. [Enter MVP Here]
+    
+* Enter statement here
 
 ## 8. Bonus Features
-    
-* Logged in and guest users have access to question categories.
-* Logged in users have the ability to comment on questions/answers.
-* Logged in users have the ability to post code snippets.
+        
+* Enter statement here
