@@ -8,21 +8,24 @@
 
 ## 2. Hosting on Heroku
 
-## 3. [Enter MVP Here]
+## 3. Shopping Cart
     
-* Enter statement here
+* Users can browser, add, and remove items from the shopping cart.
 
-## 4. [Enter MVP Here]
+## 4. Search
     
-* Enter statement here
+* Users can search for specific items.
 
-## 5. [Enter MVP Here]
+## 5. Easy-to-use checkout system
     
-* Enter statement here
+* Users can purchase items filling out an order and shipping form.
 
-## 6. [Enter MVP Here]
+## 6. Reviews
     
-* Enter statement here
+* Users can create reviews for a product.
+* Users can edit reviews.
+* Users can delete their reviews.
+* Users can view all reviews in their profile.
 
 ## 8. Bonus Features
         
