@@ -11,7 +11,7 @@
 
 ## 3. Shopping Cart
     
-* Users can browser, add, and remove items from the shopping cart.
+* Users can browse, add, and remove items from the shopping cart.
 
 ## 4. Search
     
