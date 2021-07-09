@@ -3,35 +3,22 @@
 ## Users
 
 * Sign Up
-
   * `POST /users/sign-up`  
-
 * Log In
-
   * `POST /users/login`
 
 ## Order
 * Grab orders
-
    * `GET /api/orders`
-
 * Grab a specific order
-
    * `GET /api/orders/:id`
-
 * Create an order
-
    * `POST /api/orders`
-
 * Edit an order
-
    * `PUT/POST api/orders/:id`
-
 * Delete a selected order
-
    * `DELETE /api/orders/:id`
  
-
 ## [Enter feature here]
 
   * `GET /questions`              - Gets all the questions
