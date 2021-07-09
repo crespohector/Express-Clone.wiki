@@ -3,6 +3,7 @@
 ## 1. New account creation, log in, log out, and demo login
  
 * Users can create an account, log in, and log out.
+* Users can log in and log out using Google and Facebook authentication.
 * Users can use a demo log in to try the site.
 * Logged out users are directed to the home page.
 
