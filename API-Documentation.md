@@ -1,11 +1,16 @@
 # API-Routes
 
 ## Users
-
 * Sign Up
   * `POST /users/sign-up`  
 * Log In
   * `POST /users/login`
+
+## Cart
+* Grab a user's cart
+   * `GET /api/cart/:id`
+* Edit a user's cart
+   * `PUT/POST api/orders/:id`
 
 ## Order
 * Grab orders
