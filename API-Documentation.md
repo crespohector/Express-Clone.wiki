@@ -2,40 +2,32 @@
 
 ## Users
 * Sign Up
-  * `POST /users/sign-up`  
+  * `POST /signup`  
 * Log In
-  * `POST /users/login`
+  * `POST /login`
 
-## Cart
-* Grab a user's cart
-   * `GET /api/cart/:id`
-* Edit a user's cart
-   * `PUT/POST api/orders/:id`
+## Products
+* Get all the products 
+   * `GET /products`
+* Get a specfic product
+   * `GET /products/:id`
 
-## Order
-* Grab orders
-   * `GET /api/orders`
-* Grab a specific order
-   * `GET /api/orders/:id`
+## Orders
+* Get all orders from a user
+   * `GET /user/:userId/orders`
+* Get a specific order from a user
+   * `GET /user/:userId/orders/:id`
 * Create an order
-   * `POST /api/orders`
-* Edit an order
-   * `PUT/POST api/orders/:id`
-* Delete a selected order
-   * `DELETE /api/orders/:id`
- 
-## [Enter feature here]
+   * `POST /orders`
 
-  * `GET /questions`              - Gets all the questions
-  * `GET /questions/:quesId`      - Gets a specific question
-  * `POST /questions`             - Posts a new question
-  * `PUT /questions/:quesId`      - Updates a specific question
-  * `DELETE /questions/:quesId`   - Deletes a question
-
-## [Enter feature here]
-
-  * `GET /answers`              - Gets all answers
-  * `GET /answers/:answerId`       - Gets a specific answer
-  * `POST /answers`             - Posts a new answer
-  * `PUT /answers/:answerId`      - Updates a specific answer
-  * `DELETE /answers/:answerId`   - Deletes a answer
+## Reviews
+* Get all reviews from a user
+   * `GET /user/:userId/reviews`
+* Get a specific review from a user
+   * `GET /user/:userId/reviews/:id`
+* Create a review
+   * `POST /user/:userId/reviews`
+* Edit a review
+   * `PUT /user/:userId/reviews/:id`
+* Delete a review
+   * `DELETE /user/:userId/reviews/:id`
