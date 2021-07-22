@@ -1,6 +1,8 @@
 
 # **Database Schema**
 
+[Express.pdf](https://github.com/crespohector/Express-Clone/files/6859402/Express.pdf)
+
 ## `users`
 
 | Column Name | Data Type | Details               |
