@@ -30,7 +30,6 @@
 | category    | varchar    | Not Null              |
 | description | text       | Not Null              |
 | image_url   | varchar    | Not Null              |
-| order_id    | Integer    | FK                    |
 
 ## `orders`
 
