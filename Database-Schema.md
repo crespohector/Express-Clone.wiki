@@ -1,7 +1,7 @@
 
 # **Database Schema**
 
-![Express](https://user-images.githubusercontent.com/76798385/126577004-35d7d600-cd9c-4010-aa53-7e28c188ebcc.png)
+![Express (1)](https://user-images.githubusercontent.com/76798385/126577601-87a1eeb9-b97d-47cf-a477-688d0df7e51b.png)
 
 ## `users`
 
