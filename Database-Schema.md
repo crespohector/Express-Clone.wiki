@@ -1,7 +1,7 @@
 
 # **Database Schema**
 
-[Express.pdf](https://github.com/crespohector/Express-Clone/files/6859402/Express.pdf)
+![Express](https://user-images.githubusercontent.com/76798385/126577004-35d7d600-cd9c-4010-aa53-7e28c188ebcc.png)
 
 ## `users`
 
