@@ -14,14 +14,14 @@ This page displays a signup form.
 ## `/`
 This page displays the home page.
 
-## `/carts/:id`
+## `/cart`
 This displays the user's cart
-* `GET /carts/:id
+* `GET /cart/
 
 ## `/orders`
 This displays a user's orders
-* `GET /orders
+* `GET /user/orders
 
 ## `/orders/:id`
 This displays a specific order
-* `GET /orders/:id
+* `GET /user/orders/:id
